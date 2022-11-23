@@ -6,7 +6,7 @@ When communicating with the Unity MR Plugin team to troubleshoot issues, the fol
 
 > _NOTE: These instructions are applicable to collect traces on PC or Windows Mixed Reality immersive headsets only._
 
-> Before starting, please close any Unity Editor instance. This is to ensure that the trace to capture will start from a fresh state.
+> Before starting, please close any OpenXR application or Unity Editor instance. This is to ensure that the trace to capture will start from a fresh state.
 
 > 1. Download the [tracing profile](https://github.com/microsoft/OpenXR-Unity-MixedReality-Samples/raw/main/MRPlugin.wprp) (`MRPlugin.wprp`)
 > 1. Open an **elevated** command line prompt or PowerShell prompt
@@ -21,7 +21,7 @@ When communicating with the Unity MR Plugin team to troubleshoot issues, the fol
 
 > _NOTE: These instructions are applicable to HoloLens 2 and Windows Mixed Reality immersive headsets._
 
-> Before starting, please close any OpenXR application, and close the Mixed Reality Portal. This is to ensure that the trace to capture will start from a fresh state.
+> Before starting, please close any OpenXR application. This is to ensure that the trace to capture will start from a fresh state.
 
 > 1. [Enable the Device Portal](https://docs.microsoft.com/en-us/windows/uwp/debug-test-perf/device-portal-desktop#set-up-windows-device-portal-on-a-desktop-device)
 > 1. Download the [tracing profile](https://github.com/microsoft/OpenXR-Unity-MixedReality-Samples/raw/main/MRPlugin.wprp) (`MRPlugin.wprp`)
