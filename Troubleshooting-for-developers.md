@@ -4,7 +4,7 @@ When communicating with the Unity MR Plugin team to troubleshoot issues, the fol
 
 > # Capture a diagnostics trace from the command line
 
-> _NOTE: These instructions are applicable to collect traces on PC or Windows Mixed Reality immersive headsets only._
+> _NOTE: These instructions are applicable to collect traces on PC or Windows Mixed Reality immersive headsets, AppRemoting and PlayMode in Unity editor._
 
 > Before starting, please close any OpenXR application or Unity Editor instance. This is to ensure that the trace to capture will start from a fresh state.
 
